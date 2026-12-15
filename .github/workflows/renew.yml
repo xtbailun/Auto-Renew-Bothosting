@@ -33,7 +33,7 @@ jobs:
 
 
 
-   - name: 🚀 运行续期脚本
+      - name: 🚀 运行续期脚本
         env:
           EMAIL: ${{ secrets.EMAIL }}
           PASSWORD: ${{ secrets.PASSWORD }}
